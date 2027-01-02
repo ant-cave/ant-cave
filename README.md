@@ -44,6 +44,11 @@
 | deep-student | AI learning workbench | Python |
 | py-totp | TOTP authentication app | Python |
 
+## Site & Blog
+
+- Homepage: [me.011420.xyz](https://me.011420.xyz/)
+- Blog: [me.011420.xyz/blog](https://me.011420.xyz/blog/)
+
 ## Contact
 
 <p align="center">
